@@ -1,6 +1,6 @@
 # Planos táctiles de evacuación · Edificios 310 y 311 (FCE, UNAL, Bogotá)
 
-**Borrador técnico de AC3, 31-dic-2026 (v2.2).** No es un plano oficial de evacuación. No reemplaza la señalización ni el plan de emergencias de la Universidad Nacional.
+**Borrador técnico de AC3, 31-dic-2026 (v2.3).** No es un plano oficial de evacuación. No reemplaza la señalización ni el plan de emergencias de la Universidad Nacional.
 
 Son 10 placas de 220 × 220 × 6 mm (mapa y leyenda de 5 pisos). Están en relieve y tienen braille en español (grado 1). Se pueden imprimir en 3D con PLA mate.
 
