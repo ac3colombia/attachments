@@ -1,6 +1,6 @@
 # Planos táctiles de evacuación · Edificios 310 y 311 (FCE, UNAL, Bogotá)
 
-**Borrador técnico de AC3, 31-dic-2026 (v2.1).** No es un plano oficial de evacuación. No reemplaza la señalización ni el plan de emergencias de la Universidad Nacional.
+**Borrador técnico de AC3, 31-dic-2026 (v2.2).** No es un plano oficial de evacuación. No reemplaza la señalización ni el plan de emergencias de la Universidad Nacional.
 
 Son 10 placas de 220 × 220 × 6 mm (mapa y leyenda de 5 pisos). Están en relieve y tienen braille en español (grado 1). Se pueden imprimir en 3D con PLA mate.
 
@@ -18,6 +18,6 @@ Son 10 placas de 220 × 220 × 6 mm (mapa y leyenda de 5 pisos). Están en relie
 
 ## Datos y licencia
 
-- Las placas se hicieron con datos de **© colaboradores de OpenStreetMap**, disponibles bajo la licencia ODbL (https://www.openstreetmap.org/copyright). Fecha de los datos: 31-dic-2026, 02:35.
+- Las placas se hicieron con datos de **© colaboradores de OpenStreetMap**, disponibles bajo la licencia ODbL (https://www.openstreetmap.org/copyright). Fecha de los datos: 31-dic-2026, 08:19 (26 rutas de evacuación).
 - Las placas son una **obra producida** a partir de esos datos (ODbL §4.3). Deben conservar el crédito «© OpenStreetMap», que ya va impreso en cada placa.
-- Licencia de las placas, las imágenes y las instrucciones: **[pendiente de confirmar por AC3]**.
+- Licencia de las placas, las imágenes y las instrucciones: **CC BY 4.0** ([texto completo](LICENSE-CC-BY-4.0.txt), https://creativecommons.org/licenses/by/4.0/deed.es). Se pueden usar, imprimir y modificar, incluso con fines comerciales. A cambio hay que dar crédito así: «AC3 – Asociación de Cartografía Colaborativa de Colombia (ac3.org.co). Datos © colaboradores de OpenStreetMap (ODbL)».
